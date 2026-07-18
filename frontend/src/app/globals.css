@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-surface-container-lowest: #ffffff;
+  --color-on-secondary-fixed-variant: #5d4037;
+  --color-on-error: #ffffff;
+  --color-tertiary-fixed-dim: #bacda4;
+  --color-surface-variant: #e6e2d9;
+  --color-primary-fixed: #ffdfa0;
+  --color-tertiary-fixed: #d6e9be;
+  --color-secondary-container: #fed3c7;
+  --color-outline: #817662;
+  --color-inverse-on-surface: #f4f0e7;
+  --color-background: #fdf9f0;
+  --color-on-tertiary-container: #324223;
+  --color-surface-container-highest: #e6e2d9;
+  --color-inverse-primary: #f6be39;
+  --color-on-secondary-fixed: #2c160e;
+  --color-surface-container-low: #f7f3ea;
+  --color-secondary-fixed-dim: #e7bdb1;
+  --color-on-primary-fixed: #261a00;
+  --color-on-tertiary-fixed: #111f05;
+  --color-on-secondary: #ffffff;
+  --color-on-primary-fixed-variant: #5c4300;
+  --color-surface-tint: #795900;
+  --color-on-background: #1c1c17;
+  --color-tertiary: #536442;
+  --color-outline-variant: #d3c5ae;
+  --color-on-tertiary-fixed-variant: #3c4c2c;
+  --color-on-surface-variant: #4f4634;
+  --color-inverse-surface: #31312b;
+  --color-surface: #fdf9f0;
+  --color-surface-container-high: #ece8df;
+  --color-surface-bright: #fdf9f0;
+  --color-primary: #795900;
+  --color-on-error-container: #93000a;
+  --color-surface-dim: #dddad1;
+  --color-on-secondary-container: #795950;
+  --color-error-container: #ffdad6;
+  --color-on-tertiary: #ffffff;
+  --color-error: #ba1a1a;
+  --color-primary-fixed-dim: #f6be39;
+  --color-primary-container: #d4a017;
+  --color-on-primary-container: #503a00;
+  --color-on-primary: #ffffff;
+  --color-on-surface: #1c1c17;
+  --color-tertiary-container: #9cae87;
+  --color-secondary: #77574d;
+  --color-surface-container: #f1eee5;
+  --color-secondary-fixed: #ffdbd0;
+
+  /* Fonts */
+  --font-display-lg: "Libre Caslon Text", serif;
+  --font-label-sm: "Work Sans", sans-serif;
+  --font-body-lg: "Work Sans", sans-serif;
+  --font-headline-lg-mobile: "Libre Caslon Text", serif;
+  --font-title-md: "Libre Caslon Text", serif;
+  --font-body-md: "Work Sans", sans-serif;
+  --font-headline-lg: "Libre Caslon Text", serif;
+
+  /* Font Sizes */
+  --text-display-lg: 48px;
+  --text-display-lg--line-height: 56px;
+  --text-display-lg--letter-spacing: -0.02em;
+  --text-display-lg--font-weight: 700;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.05em;
+  --text-label-sm--font-weight: 600;
+
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 28px;
+  --text-body-lg--font-weight: 400;
+
+  --text-headline-lg-mobile: 28px;
+  --text-headline-lg-mobile--line-height: 36px;
+  --text-headline-lg-mobile--font-weight: 600;
+
+  --text-title-md: 20px;
+  --text-title-md--line-height: 28px;
+  --text-title-md--font-weight: 600;
+
+  --text-body-md: 16px;
+  --text-body-md--line-height: 24px;
+  --text-body-md--font-weight: 400;
+
+  --text-headline-lg: 32px;
+  --text-headline-lg--line-height: 40px;
+  --text-headline-lg--font-weight: 600;
+
+  /* Spacing */
+  --spacing-stack-lg: 48px;
+  --spacing-container-max: 1280px;
+  --spacing-gutter: 24px;
+  --spacing-base: 8px;
+  --spacing-stack-sm: 12px;
+  --spacing-stack-md: 24px;
+  --spacing-margin-desktop: 64px;
+  --spacing-margin-mobile: 16px;
+
+  /* Radii */
+  --radius-DEFAULT: 0.25rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-full: 9999px;
+}
+
+/* Custom styles for animations or overrides not covered by Tailwind config */
+.glass-panel {
+  background: rgba(253, 249, 240, 0.85); /* surface color with opacity */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(211, 197, 174, 0.3); /* outline-variant */
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.floating-animation {
+  animation: float 6s ease-in-out infinite;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-on-background);
+  font-family: var(--font-body-md);
+}
